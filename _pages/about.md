@@ -113,8 +113,7 @@ Developed a full-stack platform featuring authentication, inventory and order ma
 
 ### 🛠 Skills
 **Research:** Interactive Prototyping, LLM Benchmarking and Evaluation (datasets, tests, and metrics),
-Experimental and User Study Design, Qualitative (reflexive thematic analysis, interviews) & Quantita-
-tive (statistical testing, surveys) Methods, Mathematical Modeling and Optimization, Scientific Writing.
+Experimental and User Study Design, Qualitative (reflexive thematic analysis, interviews) & Quantitative (statistical testing, surveys) Methods, Mathematical Modeling and Optimization, Scientific Writing.
 <br><br>
 **Technical:** Full-Stack Web Development, LLM Application Development, Android Programming, Prompt
 Engineering, Unity, C, C++, C#, Python, PyTorch, Scikit-learn, Java, SQL, MongoDB, Git.
