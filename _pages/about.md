@@ -18,7 +18,7 @@ nav: false
 <style>
 .profile {
   position: relative;
-  top: -30px;
+  top: -45px;
 }
 </style>
 
