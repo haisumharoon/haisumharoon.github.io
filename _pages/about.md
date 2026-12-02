@@ -21,15 +21,17 @@ I am a final-year Computer Science undergraduate at Information Technology Unive
 <strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027</strong>.
 
 <div style="margin-top: 20px; margin-bottom: 30px;">
-  <a href="/assets/pdf/CV__Updated.pdf" target="_blank" style="text-decoration: none;">
-    <button type="button" class="btn btn-outline-primary btn-sm">Download CV</button>
+  <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}"
+     target="_blank"
+     class="btn btn-outline-primary btn-sm">
+    Download CV
   </a>
   &nbsp; &nbsp;
-  <a href="mailto:haisumharoon@gmail.com" style="text-decoration: none;">
-    <button type="button" class="btn btn-outline-secondary btn-sm">Email Me</button>
+  <a href="mailto:haisumharoon@gmail.com"
+     class="btn btn-outline-secondary btn-sm">
+    Email Me
   </a>
 </div>
-
 ***
 
 <!-- RESEARCH EXPERIENCE SECTION -->
