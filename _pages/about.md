@@ -58,7 +58,6 @@ effectiveness.
 * Applied reflexive thematic analysis on diary entries as the primary coder.
   
 **Security and Privacy, Software Engineering**
-Undergraduate Researcher 
 *UIUC+ Research Program | Under Dr. Darko Marinov*
 <br>
 * Selected from 1,500+ (5% acceptance rate) international applicants for the UIUC+ Research
