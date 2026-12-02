@@ -25,7 +25,7 @@ nav: false
 <!-- BIO SECTION -->
 **haisumharoon@gmail.com**
 <br><br>
-I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk/">Information Technology University (ITU)</a>, Lahore, Pakistan. My interests broadly span Accessibility, Human-Computer Interaction, and Responsible AI. 
+I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk/">Information Technology University (ITU)</a>, Lahore, Pakistan. My interests broadly span Accessibility, Human-Computer Interaction, and AI Safety. 
 <br>
 <br>
 Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</a>.
