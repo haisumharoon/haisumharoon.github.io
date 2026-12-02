@@ -29,7 +29,8 @@ I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk
 Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</a>.
 <br>
 <br>
-<strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong>
+<strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong> 
+<br>
 
 
 ***
