@@ -14,6 +14,12 @@ social: true
 nav: false
 ---
 
+<style>
+.profile img {
+  transform: translateY(-15px);
+}
+</style>
+
 <!-- BIO SECTION -->
 **haisumharoon@gmail.com**
 <br><br>
@@ -21,8 +27,8 @@ I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk
 <br>
 <br>
 Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</a>.
-<br><br>
-
+<br>
+<br>
 <strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong>
 
 
@@ -77,7 +83,7 @@ failures were due to obsolete tests.
 
 ### 💻 Programming Projects & App Development
 
-**SignBridge: Augmented Reality Assistive Communication**
+**SignBridge: American Sign Language in Augmented Reality (AR)**
 *Unity, C#, AR Foundation, Vosk, Blender*
 <br>
 
@@ -89,7 +95,7 @@ Developed an AR-based assistive communication system for deaf and hard-of-hearin
 
 Developed a fault-tolerant distributed storage system using TCP/IP socket programming and Winsock2. Implemented dynamic file chunking, XOR encryption, metadata management, and reassembly maps to distribute and reconstruct files across multiple nodes.
 
-**DriveSense: Driving Behavior Monitoring**
+**DriveSense: Driving Behavior Monitoring App**
 *Android, Java, Google Maps API*
 <br>
 
