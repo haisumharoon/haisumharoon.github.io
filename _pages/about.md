@@ -14,11 +14,20 @@ social: true
 nav: false
 ---
 
-
 <style>
-.profile {
-  position: relative;
-  top: -45px;
+@media (min-width: 768px) {
+  .profile {
+    position: relative;
+    top: -45px;
+  }
+}
+
+@media (max-width: 767px) {
+  .profile {
+    position: static;
+    top: auto;
+    margin-top: 20px;
+  }
 }
 </style>
 
