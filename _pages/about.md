@@ -20,7 +20,7 @@ nav: false
 I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk/">Information Technology University (ITU)</a>, Lahore, Pakistan. My interests broadly span Accessibility, Human-Computer Interaction, and Responsible AI. 
 <br>
 <br>
-Here is my <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}">CV</a>.
+Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</a>.
 <br><br>
 
 <strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong>
