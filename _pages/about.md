@@ -19,7 +19,7 @@ nav: false
 I am a final-year Computer Science undergraduate at Information Technology University (ITU), Lahore, Pakistan. My interests span Human-Computer Interaction, accessibility, and security. I'm planning to pursue a **PhD in Fall 2027** and am currently exploring programs that align with my interests.
 
 <div style="margin-top: 20px; margin-bottom: 30px;">
-  <a href="/assets/pdf/Haisum_cv.pdf" target="_blank" style="text-decoration: none;">
+  <a href="/assets/pdf/CV__Updated.pdf" target="_blank" style="text-decoration: none;">
     <button type="button" class="btn btn-outline-primary btn-sm">Download CV</button>
   </a>
   &nbsp; &nbsp;
