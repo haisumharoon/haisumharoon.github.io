@@ -14,9 +14,11 @@ social: true
 nav: false
 ---
 
+
 <style>
-.profile img {
-  transform: translateY(-15px);
+.profile {
+  position: relative;
+  top: -30px;
 }
 </style>
 
