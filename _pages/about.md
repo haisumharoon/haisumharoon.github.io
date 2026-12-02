@@ -16,26 +16,23 @@ nav: false
 
 <!-- BIO SECTION -->
 **haisumharoon@gmail.com**
+<br><br>
 I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk/">Information Technology University (ITU)</a>, Lahore, Pakistan. My interests broadly span Accessibility, Human-Computer Interaction, and Responsible AI. 
 <br>
 <br>
+Here is my <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}">CV</a>.
+<br><br>
+
 <strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong>
 
-<div style="margin-top: 20px; margin-bottom: 30px;">
-  <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}"
-     target="_blank"
-     class="btn btn-outline-primary btn-sm">
-    CV
-  </a>
-</div>
+
 ***
 
 <!-- RESEARCH EXPERIENCE SECTION -->
 
 ### 🔬 Research Experience
 
-**Accessiblity, HCI, AI Safety**
-* | Tufts University, MA, USA*
+**Accessiblity, HCI, AI Safety** | Tufts University, MA, USA
 <br>
 * Conducted an empirical study to investigate how LLMs evaluate autistic communication styles in
 cross-neurotype interactions.
@@ -48,8 +45,7 @@ about how such systematic penalization may influence real-world outcomes for aut
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
 
-**HCI, AI for Mental Health, ICT4D**
-* | Information Technology University, Lahore, Pakistan*
+**HCI, AI for Mental Health, ICT4D** | Information Technology University, Lahore, Pakistan
 <br>
 * Led and conducted a diary study collecting 20 day interaction data with a mental health chatbot
 from adults in Pakistan who had self-reported mental health conditions.
@@ -57,8 +53,7 @@ from adults in Pakistan who had self-reported mental health conditions.
 effectiveness.
 * Applied reflexive thematic analysis on diary entries as the primary coder.
   
-**Security and Privacy, Software Engineering**
-* | UIUC, IL, USA*
+**Security and Privacy, Software Engineering** | UIUC, IL, USA
 <br>
 * Selected from 1,500+ (5% acceptance rate) international applicants for the UIUC+ Summer Research
 Program in software engineering.
@@ -69,8 +64,7 @@ pass/fail behavior and analyzing execution logs, failure patterns, and reproduci
 * Executed test suites on 59 repositories from DS APACHE and DS GITHUB, investigating whether
 failures were due to obsolete tests.
 
-**Cyber-Physical and Multi-Agent Systems**
-* | Information Technology University, Lahore, Pakistan*
+**Cyber-Physical and Multi-Agent Systems** | Information Technology University, Lahore, Pakistan
 <br>
 * Developed a distributed Model Predictive Control (MPC) framework for coordinating autonomous agents under system dynamics and safety constraints.
 * Derived an ADMM-based method to decompose multi-agent coordination into smaller, locally solvable optimization problems.
