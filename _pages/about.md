@@ -62,7 +62,7 @@ autistic communication styles across all decision-making tasks in our test suite
 about how such systematic penalization may influence real-world outcomes for autistic individuals.
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
-* Our <a href = "https://drive.google.com/file/d/1Jw2YhUZMXh6M4oaGiaBIG0PZpsvxPTYP/view?usp=sharing">**research paper**</a> is under submission at ACM CHI 2027.
+* Our <a href = "https://drive.google.com/file/d/1Jw2YhUZMXh6M4oaGiaBIG0PZpsvxPTYP/view?usp=sharing"><strong style="color: blue;">research paper</strong></a> is under submission at **ACM CHI 2027**.
 
 **HCI, AI for Mental Health, ICT4D** | Information Technology University, Lahore, Pakistan
 <br>
