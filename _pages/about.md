@@ -40,7 +40,7 @@ I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk
 Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</a>.
 <br>
 <br>
-<strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong> 
+<strong style="color: red;">I'm exploring PhD opportunities in USA to start in Fall 2027!</strong> 
 <br>
 
 
@@ -62,6 +62,7 @@ autistic communication styles across all decision-making tasks in our test suite
 about how such systematic penalization may influence real-world outcomes for autistic individuals.
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
+* Our <a href = "https://drive.google.com/file/d/1Jw2YhUZMXh6M4oaGiaBIG0PZpsvxPTYP/view?usp=sharing">**research paper**</a> is under submission at ACM CHI 2027.
 
 **HCI, AI for Mental Health, ICT4D** | Information Technology University, Lahore, Pakistan
 <br>
