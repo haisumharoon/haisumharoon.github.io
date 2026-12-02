@@ -25,7 +25,7 @@ I am a final-year Computer Science undergraduate at <a href ="https://itu.edu.pk
   <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}"
      target="_blank"
      class="btn btn-outline-primary btn-sm">
-    Download CV
+    CV
   </a>
 </div>
 ***
