@@ -18,7 +18,8 @@ nav: false
 
 I am a final-year Computer Science undergraduate at Information Technology University (ITU), Lahore, Pakistan. My interests broadly span Accessibility, Human-Computer Interaction, and Responsible AI. 
 <br>
-<strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027</strong>.
+<br>
+<strong style="color: red;">I'm exploring PhD opportunities to start in Fall 2027!</strong>.
 
 <div style="margin-top: 20px; margin-bottom: 30px;">
   <a href="{{ '/assets/pdf/CV__Updated.pdf' | relative_url }}"
@@ -38,7 +39,7 @@ I am a final-year Computer Science undergraduate at Information Technology Unive
 
 ### 🔬 Research Experience
 
-**AI Safety, Accessiblity, HCI**
+**Accessiblity, HCI, AI Safety**
 *Tufts University, MA, USA*
 <br>
 * Conducted an empirical study to investigate how LLMs evaluate autistic communication styles in
@@ -52,7 +53,7 @@ about how such systematic penalization may influence real-world outcomes for aut
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
 
-**AI for Mental Health, HCI, ICT4D**
+**HCI, AI for Mental Health, ICT4D**
 *Information Technology University, Lahore, Pakistan*
 <br>
 * Led and conducted a diary study collecting 20 day interaction data with a mental health chatbot
@@ -119,6 +120,6 @@ Developed a full-stack platform featuring authentication, inventory and order ma
 **Research:** Interactive Prototyping, LLM Benchmarking and Evaluation (datasets, tests, and metrics),
 Experimental and User Study Design, Qualitative (reflexive thematic analysis, interviews) & Quantita-
 tive (statistical testing, surveys) Methods, Mathematical Modeling and Optimization, Scientific Writing.
-<br>
+<br><br>
 **Technical:** Full-Stack Web Development, LLM Application Development, Android Programming, Prompt
 Engineering, Unity, C, C++, C#, Python, PyTorch, Scikit-learn, Java, SQL, MongoDB, Git.
