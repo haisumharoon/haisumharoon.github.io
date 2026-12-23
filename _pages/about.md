@@ -13,8 +13,13 @@ news: false
 social: true
 nav: false
 ---
-
 <style>
+.profile img {
+  max-width: 270px;
+  width: 100%;
+  height: auto;
+}
+
 @media (min-width: 768px) {
   .profile {
     position: relative;
