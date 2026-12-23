@@ -16,8 +16,8 @@ nav: false
 <style>
 @media (min-width: 768px) {
   .profile img {
-    width: 260px !important;
-    max-width: 260px !important;
+    width: 225px !important;
+    max-width: 225px !important;
     height: auto !important;
   }
 
