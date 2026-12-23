@@ -49,8 +49,7 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 ### 📰 News
 
-**Dec 26**   Our [paper](https://rukhshan23.github.io/chi27.pdf) investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!.
-
+**Dec 26**&nbsp;&nbsp; Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue;">paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
 
 ***
 
