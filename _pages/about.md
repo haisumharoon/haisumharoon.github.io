@@ -47,9 +47,11 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 ***
 
 
+
 ### 📰 News
 
-- 📄 Our [paper](https://rukhshan23.github.io/chi27.pdf) investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
+📄 Our [paper](https://rukhshan23.github.io/chi27.pdf) investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
+
 
 
 
@@ -128,7 +130,9 @@ Developed a full-stack platform featuring authentication, inventory and order ma
 
 ***
 
+
 <!-- SKILLS SECTION -->
+
 
 ### 🛠 Skills
 **Research:** Interactive Prototyping, LLM Benchmarking and Evaluation (datasets, tests, and metrics),
