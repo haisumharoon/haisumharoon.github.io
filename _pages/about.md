@@ -50,7 +50,7 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 ### 📰 News
 
-Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue; text-decoration: underline;">research paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at <strong style="color: blue;">ACM CHI 2027</strong>!
+Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue; text-decoration: underline;">research paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
 
 ***
 
