@@ -46,9 +46,14 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 ***
 
-### 📰 News
+<h2>News</h2>
 
-- 📄 Our [paper](https://rukhshan23.github.io/chi27.pdf) examining how LLMs evaluate autistic communication in high-stakes decision-making contexts has been accepted at **ACM CHI 2027**!
+<div style="display: grid; grid-template-columns: 115px 1fr; gap: 15px; margin: 15px 0; font-size: 16px; line-height: 1.6;">
+  <strong>Dec 2026</strong>
+  <span>📄 Our <a href="https://rukhshan23.github.io/chi27.pdf">paper</a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at <strong>ACM CHI 2027</strong>!</span>
+</div>
+
+***
 
 <!-- RESEARCH EXPERIENCE SECTION -->
 
@@ -66,7 +71,6 @@ autistic communication styles across all decision-making tasks in our test suite
 about how such systematic penalization may influence real-world outcomes for autistic individuals.
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
-* Our <a href = "https://drive.google.com/file/d/1Jw2YhUZMXh6M4oaGiaBIG0PZpsvxPTYP/view?usp=sharing"><strong style="color: blue;">research paper</strong></a> is under submission at **ACM CHI 2027**.
 
 **HCI, AI for Mental Health, ICT4D** | Information Technology University, Lahore, Pakistan
 <br>
