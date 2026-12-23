@@ -56,7 +56,6 @@ Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue;
 
 <!-- RESEARCH EXPERIENCE SECTION -->
 <br>
-<br>
 ### 🔬 Research Experience
 
 **Accessiblity, HCI, AI Safety** | Tufts University, MA, USA
