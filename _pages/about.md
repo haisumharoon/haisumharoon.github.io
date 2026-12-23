@@ -5,7 +5,7 @@ permalink: /
 
 profile:
   align: right
-  image: profp2.jpg
+  image: profp2.jpeg
   image_circular: false
 
 selected_papers: false
