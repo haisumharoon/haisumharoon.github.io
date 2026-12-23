@@ -48,10 +48,11 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 <h2>News</h2>
 
-<div style="display: grid; grid-template-columns: 115px 1fr; gap: 15px; margin: 15px 0; font-size: 16px; line-height: 1.6;">
+<div style="display: grid; grid-template-columns: 110px 1fr; gap: 20px; margin: 25px 0 35px; line-height: 1.7;">
   <strong>Dec 2026</strong>
   <span>📄 Our <a href="https://rukhshan23.github.io/chi27.pdf">paper</a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at <strong>ACM CHI 2027</strong>!</span>
 </div>
+
 
 ***
 
