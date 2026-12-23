@@ -14,13 +14,13 @@ social: true
 nav: false
 ---
 <style>
-.profile img {
-  max-width: 270px;
-  width: 100%;
-  height: auto;
-}
-
 @media (min-width: 768px) {
+  .profile img {
+    width: 260px !important;
+    max-width: 260px !important;
+    height: auto !important;
+  }
+
   .profile {
     position: relative;
     top: -45px;
@@ -30,8 +30,13 @@ nav: false
 @media (max-width: 767px) {
   .profile {
     position: static;
-    top: auto;
     margin-top: 20px;
+  }
+
+  .profile img {
+    width: 100% !important;
+    max-width: 260px !important;
+    height: auto !important;
   }
 }
 </style>
