@@ -41,7 +41,8 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 <br>
 <br>
 <strong style="color: red;">I'm exploring PhD opportunities in USA to start in Fall 2027!</strong> 
-<br>]
+<br>
+<br>
 
 
 ***
@@ -49,11 +50,13 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 ### 📰 News
 
-**Dec 26**&nbsp;&nbsp; Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue;">paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
+Our <a href="https://rukhshan23.github.io/chi27.pdf"><strong style="color: blue;">research paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
 
 ***
 
 <!-- RESEARCH EXPERIENCE SECTION -->
+<br>
+<br>
 ### 🔬 Research Experience
 
 **Accessiblity, HCI, AI Safety** | Tufts University, MA, USA
