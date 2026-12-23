@@ -41,21 +41,19 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 <br>
 <br>
 <strong style="color: red;">I'm exploring PhD opportunities in USA to start in Fall 2027!</strong> 
-<br>
+<br>]
 
 
 ***
-
 
 
 ### 📰 News
 
-📄 Our [paper](https://rukhshan23.github.io/chi27.pdf) investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
-
-
+**Dec 26**   Our [paper](https://rukhshan23.github.io/chi27.pdf) investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!.
 
 
 ***
+
 <!-- RESEARCH EXPERIENCE SECTION -->
 ### 🔬 Research Experience
 
