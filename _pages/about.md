@@ -60,7 +60,7 @@ Here is my <a href="{{ '/assets/pdf/CV__Updated_(1).pdf' | relative_url }}">CV</
 
 ### 📰 News
 
-Our <a href="https://haisumharoon.github.io/chi27.pdf"><strong style="color: blue; text-decoration: underline;">research paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making contexts was accepted at **ACM CHI 2027**!
+Our <a href="https://haisumharoon.github.io/chi27.pdf"><strong style="color: blue; text-decoration: underline;">research paper</strong></a> investigating how LLMs evaluate autistic communication styles in high-stakes decision-making scenarios was accepted at **ACM CHI 2027**!
 
 ***
 
@@ -79,7 +79,7 @@ autistic communication styles across all decision-making tasks in our test suite
 about how such systematic penalization may influence real-world outcomes for autistic individuals.
 * Applied reflexive thematic analysis as the second coder of qualitative data from think-aloud dataset
 review sessions and semi-structured interviews conducted with autistic participants.
-* Our paper has been accept to **ACM CHI 2027**.
+* Our research paper has been accepted to **ACM CHI 2027**.
 
 **HCI, AI for Mental Health, ICT4D** | Information Technology University, Lahore, Pakistan
 <br>
